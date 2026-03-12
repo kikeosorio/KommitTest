@@ -1,0 +1,15 @@
+C:\Users\aeoso\OneDrive\Escritorio\doublyLinkedList\bin\Debug\doublyLinkedList.exe.config
+C:\Users\aeoso\OneDrive\Escritorio\doublyLinkedList\bin\Debug\doublyLinkedList.exe
+C:\Users\aeoso\OneDrive\Escritorio\doublyLinkedList\bin\Debug\doublyLinkedList.pdb
+C:\Users\aeoso\OneDrive\Escritorio\doublyLinkedList\obj\Debug\doublyLinkedList.csproj.AssemblyReference.cache
+C:\Users\aeoso\OneDrive\Escritorio\doublyLinkedList\obj\Debug\MainWindow.g.cs
+C:\Users\aeoso\OneDrive\Escritorio\doublyLinkedList\obj\Debug\App.g.cs
+C:\Users\aeoso\OneDrive\Escritorio\doublyLinkedList\obj\Debug\doublyLinkedList_MarkupCompile.cache
+C:\Users\aeoso\OneDrive\Escritorio\doublyLinkedList\obj\Debug\doublyLinkedList_MarkupCompile.lref
+C:\Users\aeoso\OneDrive\Escritorio\doublyLinkedList\obj\Debug\MainWindow.baml
+C:\Users\aeoso\OneDrive\Escritorio\doublyLinkedList\obj\Debug\doublyLinkedList.g.resources
+C:\Users\aeoso\OneDrive\Escritorio\doublyLinkedList\obj\Debug\doublyLinkedList.Properties.Resources.resources
+C:\Users\aeoso\OneDrive\Escritorio\doublyLinkedList\obj\Debug\doublyLinkedList.csproj.GenerateResource.cache
+C:\Users\aeoso\OneDrive\Escritorio\doublyLinkedList\obj\Debug\doublyLinkedList.csproj.CoreCompileInputs.cache
+C:\Users\aeoso\OneDrive\Escritorio\doublyLinkedList\obj\Debug\doublyLinkedList.exe
+C:\Users\aeoso\OneDrive\Escritorio\doublyLinkedList\obj\Debug\doublyLinkedList.pdb

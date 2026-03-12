@@ -1,0 +1,22 @@
+﻿<Window x:Class="doublyLinkedList.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:doublyLinkedList"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Button x:Name="AddHead" Content="AddHead" HorizontalAlignment="Left" Margin="167,201,0,0" VerticalAlignment="Top" Click="Button_Click" Width="120"/>
+        <TextBox x:Name="DataTextBox" HorizontalAlignment="Left" Margin="167,166,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="120" TextChanged="TextBox_TextChanged"/>
+        <Button Content="AddTail" HorizontalAlignment="Left" Margin="167,226,0,0" VerticalAlignment="Top" Width="120" Click="Button_Click_2"/>
+        <Button Content="Remove By Index" HorizontalAlignment="Left" Margin="167,251,0,0" VerticalAlignment="Top" Width="120" Click="Button_Click_3"/>
+        <Button Content="Remove Duplciates" HorizontalAlignment="Left" Margin="167,286,0,0" VerticalAlignment="Top" Width="120" Click="Button_Click_4"/>
+        <Button Content="Search" HorizontalAlignment="Left" Margin="167,311,0,0" VerticalAlignment="Top" Click="Button_Click_1" Width="120"/>
+        <Button Content="size" HorizontalAlignment="Left" Margin="167,346,0,0" VerticalAlignment="Top" Width="120" Click="Button_Click_5"/>
+        <Label x:Name="ListLabel" Content="" HorizontalAlignment="Left" Margin="400,191,0,0" VerticalAlignment="Top" Width="188"/>
+        <Button Content="Remove Duplciates" HorizontalAlignment="Left" Margin="168,286,0,0" VerticalAlignment="Top" Width="120" Click="Button_Click_4"/>
+        <Button Content="Remove Duplciates" HorizontalAlignment="Left" Margin="167,286,0,0" VerticalAlignment="Top" Width="120" Click="Button_Click_4"/>
+
+    </Grid>
+</Window>
